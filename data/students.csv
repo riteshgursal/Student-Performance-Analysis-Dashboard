@@ -1,0 +1,11 @@
+gender,lunch,test preparation course,math score,reading score,writing score
+male,standard,none,65,70,68
+female,standard,completed,78,82,80
+male,free/reduced,none,90,88,85
+female,free/reduced,completed,55,60,58
+male,standard,none,72,75,70
+female,standard,completed,85,88,90
+male,free/reduced,none,60,65,63
+female,standard,completed,92,95,94
+male,standard,completed,80,78,79
+female,free/reduced,none,58,62,60
