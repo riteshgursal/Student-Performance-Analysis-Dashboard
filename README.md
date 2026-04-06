@@ -81,7 +81,7 @@ student-performance-analysis/
 
 ## ⚙️ Installation & Setup
 
-### 1️⃣ Clone Repository
+1️⃣ Clone Repository
 ```bash
 git clone https://github.com/your-username/student-performance-analysis.git
 cd student-performance-analysis
